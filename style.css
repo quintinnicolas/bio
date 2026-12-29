@@ -76,9 +76,9 @@ a:focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px; }
 }
 
 /* Footer */
-footer { background: linear-gradient(transparent, var(--white) 80px); color: var(--indigo); }
+footer { background: linear-gradient(transparent, var(--white) 220px); color: var(--indigo); }
 
-/* On small screens the drawing is cropped, keeping a pylon, the birds and the bush in view */
+/* On small screens the drawing is cropped, keeping a pylon, the birds and the tree in view */
 footer img {
   display: block;
   width: 100%;
